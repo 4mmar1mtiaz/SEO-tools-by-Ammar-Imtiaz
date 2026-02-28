@@ -1,0 +1,32 @@
+{
+  "name": "seord",
+  "version": "0.0.5-patch.4",
+  "description": "Advanced SEO Analyzer",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "seo",
+    "analysis",
+    "score",
+    "checker"
+  ],
+  "author": "bishwas bhandari",
+  "license": "MIT",
+
+  "bugs": {
+    "url": "https://github.com/Bishwas-py/seord/issues"
+  },
+  "homepage": "https://github.com/Bishwas-py/seord#readme",
+
+  "devDependencies": {
+    "@types/node": "^20.4.5",
+    "typescript": "^5.1.6"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12"
+  }
+}

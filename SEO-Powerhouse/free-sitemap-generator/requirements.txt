@@ -1,0 +1,13 @@
+# Free Sitemap Generator - SOTA 2026 Edition
+# Core dependencies
+
+# Web crawling
+aiohttp>=3.9.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# GUI
+PyQt6>=6.5.0
+
+# Build tools (optional)
+pyinstaller>=5.13.0
