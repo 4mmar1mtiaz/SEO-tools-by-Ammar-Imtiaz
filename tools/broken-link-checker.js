@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // www.ammarimtiaz.com
 // linkedin.com/in/ammarimtiaz
-// github.com/ammar1mtiaz
+// github.com/4mmar1mtiaz
 
 /**
  * Broken Link Checker - Standalone Script

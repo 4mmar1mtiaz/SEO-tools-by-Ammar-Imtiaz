@@ -2,7 +2,7 @@
 /*
  * www.ammarimtiaz.com
  * linkedin.com/in/ammarimtiaz
- * github.com/ammar1mtiaz
+ * github.com/4mmar1mtiaz
  */
 
 // Standalone Meta Description Checker

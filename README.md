@@ -7,7 +7,7 @@ Every tool in `tools/` is one file, has zero dependencies, and uses your own API
 Built by [Ammar Imtiaz](https://www.ammarimtiaz.com).
 
 ```bash
-git clone https://github.com/ammar1mtiaz/SEO-tools-by-Ammar-Imtiaz.git
+git clone https://github.com/4mmar1mtiaz/SEO-tools-by-Ammar-Imtiaz.git
 cd SEO-tools-by-Ammar-Imtiaz
 node tools/seo-audit.js --demo
 ```
@@ -75,7 +75,7 @@ The whole set runs offline against your own site, with no crawl budget purchased
 **Requirements:** Node.js 18 or newer. Nothing else. There is no `npm install` step because there is nothing to install.
 
 ```bash
-git clone https://github.com/ammar1mtiaz/SEO-tools-by-Ammar-Imtiaz.git
+git clone https://github.com/4mmar1mtiaz/SEO-tools-by-Ammar-Imtiaz.git
 cd SEO-tools-by-Ammar-Imtiaz
 ```
 
@@ -291,8 +291,8 @@ Issues and pull requests welcome. If a tool reports something wrong, open an iss
 
 ## More tools
 
-- [Research_Tools](https://github.com/ammar1mtiaz/Research_Tools) is 20 market research and idea validation tools, same format.
-- [Content-Agent-Helpers](https://github.com/ammar1mtiaz/Content-Agent-Helpers) is 20 ad copy, creative and brand tools, same format.
+- [Research_Tools](https://github.com/4mmar1mtiaz/Research_Tools) is 20 market research and idea validation tools, same format.
+- [Content-Agent-Helpers](https://github.com/4mmar1mtiaz/Content-Agent-Helpers) is 20 ad copy, creative and brand tools, same format.
 
 ---
 
@@ -302,7 +302,7 @@ Built by **Ammar Imtiaz**, who builds software for government contracting, SEO a
 
 - Website: [www.ammarimtiaz.com](https://www.ammarimtiaz.com)
 - LinkedIn: [linkedin.com/in/ammarimtiaz](https://www.linkedin.com/in/ammarimtiaz/)
-- GitHub: [github.com/ammar1mtiaz](https://github.com/ammar1mtiaz)
+- GitHub: [github.com/4mmar1mtiaz](https://github.com/4mmar1mtiaz)
 
 If one of these saved you a client call, star the repo so the next person finds it.
 

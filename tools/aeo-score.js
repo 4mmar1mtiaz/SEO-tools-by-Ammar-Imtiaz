@@ -16,7 +16,7 @@
  * Zero dependencies. Node 20+. Nothing to install — copy this one file and run it.
  *
  * AEO SCORE — part of seo-aeo-toolkit
- * https://github.com/ammar1mtiaz/SEO-tools-by-Ammar-Imtiaz
+ * https://github.com/4mmar1mtiaz/SEO-tools-by-Ammar-Imtiaz
  * by Ammar Imtiaz — www.ammarimtiaz.com — linkedin.com/in/ammarimtiaz
  * MIT
  */
@@ -105,7 +105,7 @@ const TITLE_PHRASE = 'AEO score';
 const TITLE_CAPS = 'AEO SCORE';
 const FILENAME = 'aeo-score.js';
 const SLUG = 'aeo-score';
-const REPO_URL = 'https://github.com/ammar1mtiaz/SEO-tools-by-Ammar-Imtiaz';
+const REPO_URL = 'https://github.com/4mmar1mtiaz/SEO-tools-by-Ammar-Imtiaz';
 
 // ─────────────────────────────────────────────────────────────────────────────
 // PROVIDER — one interface over Claude, OpenAI and Gemini. Detects whichever key
@@ -346,7 +346,7 @@ function htmlShell({ subject, eyebrow, sub, body }) {
     "sameAs": [
       "https://www.ammarimtiaz.com",
       "https://www.linkedin.com/in/ammarimtiaz/",
-      "https://github.com/ammar1mtiaz"
+      "https://github.com/4mmar1mtiaz"
     ]
   }
 }

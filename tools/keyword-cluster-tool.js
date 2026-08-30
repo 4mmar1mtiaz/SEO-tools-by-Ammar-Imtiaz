@@ -1,7 +1,7 @@
 /*
  * www.ammarimtiaz.com
  * linkedin.com/in/ammarimtiaz
- * github.com/ammar1mtiaz
+ * github.com/4mmar1mtiaz
  */
 
 // node keyword-cluster-tool.js <input> or node keyword-cluster-tool.js --demo
