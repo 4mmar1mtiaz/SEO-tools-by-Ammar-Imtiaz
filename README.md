@@ -1,6 +1,6 @@
 # SEO Tools by Ammar Imtiaz
 
-**20 free SEO tools that run in your terminal, plus a curated library of open-source SEO software.** Run a site audit, generate and validate `llms.txt`, check which AI crawlers your robots.txt allows, measure meta titles in real pixel width, generate and validate schema markup, find broken links, and cluster keywords by intent.
+**21 free SEO tools that run in your terminal, plus a curated library of open-source SEO software.** Run a site audit, generate and validate `llms.txt`, check which AI crawlers your robots.txt allows, measure meta titles in real pixel width, generate and validate schema markup, find broken links, and cluster keywords by intent.
 
 Every tool in `tools/` is one file, has zero dependencies, and uses your own API key. MIT licensed.
 
@@ -26,7 +26,7 @@ The whole set runs offline against your own site, with no crawl budget purchased
 
 ---
 
-## The 20 tools
+## The 21 tools
 
 ### Answer engine optimization (AEO) and generative engine optimization (GEO)
 
@@ -58,6 +58,7 @@ The whole set runs offline against your own site, with no crawl budget purchased
 | [`schema-markup-generator`](#schema-markup-generator) | Generates validated JSON-LD from page content | Generate JSON-LD for my page |
 | [`schema-validator`](#schema-validator) | Validates existing JSON-LD against schema.org and checks plausibility | Is my structured data valid? |
 | [`faq-schema-generator`](#faq-schema-generator) | Turns a page's headings into valid FAQPage schema | Add FAQ schema to my page |
+| [`event-jsonld-checker`](#event-jsonld-checker) | Checks basic Event JSON-LD fields and date ordering in a local file | Did I miss a field before publishing an event? |
 
 ### Content and keywords
 
@@ -192,6 +193,15 @@ node tools/schema-validator.js https://example.com
 
 #### `faq-schema-generator`
 *FAQ schema generator.* Extracts question and answer pairs from a page's existing headings and body, and emits valid FAQPage JSON-LD.
+
+#### `event-jsonld-checker`
+*Local event markup check.* Reads raw JSON-LD for Event, EducationEvent or ConferenceEvent without hitting a website or API. Checks names, locations, online attendance locations, date formatting and order, and mixed schedule and date fields. This is a preflight check, not full schema or rich-result validation.
+
+```bash
+node tools/event-jsonld-checker.mjs event.json
+```
+
+Use JSON saved from your event editor, such as [Digital Scholar’s Event Schema Generator](https://digitalscholar.in/event-schema-generator/). The command exits with 0 on pass, 1 if markup checks fail and 2 if the file cannot be read or parsed.
 
 ### Content and keywords
 
